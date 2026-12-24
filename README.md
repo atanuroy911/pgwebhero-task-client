@@ -5,7 +5,8 @@ Doctor appointment booking for patients, doctors and an admin. The full descript
 **Tech:** Next.js (App Router), React, Tailwind CSS.
 
 ## Live links
-- Website: _add after deploying_
+- Website: https://pgwebhero-task-client.vercel.app
+- API: https://pgwebhero-task-server.vercel.app
 - Admin login: _add here_
 
 ## Run it

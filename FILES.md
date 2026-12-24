@@ -30,6 +30,8 @@
 | `components/Message.js` | loading, empty, error and success box |
 | `components/GoogleButton.js` | Sign in with Google |
 | `lib/api.js` | the one function that calls the server |
+| `lib/photo.js` | picks a demo portrait for a doctor |
+| `public/` | demo pictures (drawings, not real people) |
 | `lib/auth.js` | save, read and remove the login |
 | `app/layout.js` | frame around every page |
 | `app/globals.css` | all the styling (Tailwind CSS) |

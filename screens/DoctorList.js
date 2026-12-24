@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { apiRequest } from "../lib/api";
 import Message from "../components/Message";
+import { doctorPhoto } from "../lib/photo";
 
 export default function DoctorList() {
   // the list from the server
@@ -75,11 +76,18 @@ export default function DoctorList() {
     <>
       {/* page heading */}
       <div className="hero">
-        <h1>Find a doctor</h1>
-        <p>Choose a doctor, pick a time and pay online.</p>
+        <div className="fade-up">
+          <h1>Find a doctor</h1>
+          <p>Choose a doctor, pick a time and pay online.</p>
+          <a href="#doctors" className="hero-button">
+            Book now
+          </a>
+        </div>
+        {/* the picture floats up and down */}
+        <img src="/hero.svg" alt="" className="float w-full max-w-sm" />
       </div>
 
-      <div className="filters">
+      <div className="filters" id="doctors">
         <form onSubmit={handleSearch} className="search-form">
           <input placeholder="Search by name" value={text} onChange={(e) => setText(e.target.value)} />
           <button type="submit">Search</button>
@@ -121,10 +129,10 @@ export default function DoctorList() {
 
       {!loading && !error && (
         <div className="card-grid">
-          {doctors.map((doctor) => (
-            <div className="card" key={doctor._id}>
-              {/* first letter of the name (after "Dr. ") */}
-              <div className="avatar">{doctor.name.replace("Dr. ", "").charAt(0)}</div>
+          {doctors.map((doctor, index) => (
+            // each card starts a little later than the one before
+            <div className="card fade-up" key={doctor._id} style={{ animationDelay: index * 0.08 + "s" }}>
+              <img src={doctorPhoto(doctor._id)} alt="" className="photo" />
               <h3>{doctor.name}</h3>
               <p className="text-sm font-medium text-indigo-600">{doctor.specialty}</p>
               <p className="muted">{doctor.experience} years experience</p>

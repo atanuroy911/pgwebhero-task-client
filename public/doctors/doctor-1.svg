@@ -1,0 +1,15 @@
+<!-- demo portrait 1: an original drawing, not a real person -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#e0e7ff"/>
+  
+  <path d="M38 200c4-42 30-56 62-56s58 14 62 56z" fill="#ffffff"/>
+  <path d="M84 146l16 34 16-34z" fill="#38bdf8"/>
+  <rect x="88" y="118" width="24" height="32" rx="10" fill="#f2c7a5"/>
+  <ellipse cx="100" cy="94" rx="33" ry="38" fill="#f2c7a5"/>
+  <path d="M68 88c0-32 20-46 34-46s36 8 32 46c-8-16-16-22-24-24-10 10-24 16-42 24z" fill="#2b2118"/>
+  <circle cx="87" cy="96" r="3.5" fill="#1f2937"/><circle cx="113" cy="96" r="3.5" fill="#1f2937"/>
+  
+  <path d="M89 113q11 9 22 0" fill="none" stroke="#9f4a3c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M72 156c-4 20 4 30 14 30m42-30c6 14 6 22 2 28" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="186" r="6" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+</svg>

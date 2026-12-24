@@ -8,6 +8,7 @@ import { useParams, useRouter } from "next/navigation";
 import { apiRequest } from "../lib/api";
 import { getUser } from "../lib/auth";
 import Message from "../components/Message";
+import { doctorPhoto } from "../lib/photo";
 
 export default function DoctorDetails() {
   // the id from the address /doctors/<id>
@@ -82,6 +83,7 @@ export default function DoctorDetails() {
   return (
     <>
       <div className="card">
+        <img src={doctorPhoto(doctor._id)} alt="" className="photo" />
         <h1>{doctor.name}</h1>
         <p>
           {doctor.specialty} · {doctor.experience} years · Fee ${doctor.fee}

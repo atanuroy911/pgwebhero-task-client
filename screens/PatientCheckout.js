@@ -101,7 +101,7 @@ export default function PatientCheckout() {
         <Message text="This appointment does not need payment." />
       )}
 
-      <p style={{ marginTop: 12 }}>
+      <p className="mt-4 text-center text-sm">
         <Link href="/patient/appointments">Cancel and go back</Link>
       </p>
     </div>

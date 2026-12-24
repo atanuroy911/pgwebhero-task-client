@@ -153,7 +153,7 @@ export default function PatientAppointments() {
         </div>
       )}
 
-      <div className="grid">
+      <div className="card-grid">
         {appointments.map((item) => (
           <div className="card" key={item._id}>
             <h3>{item.doctorId ? item.doctorId.name : "Doctor removed"}</h3>

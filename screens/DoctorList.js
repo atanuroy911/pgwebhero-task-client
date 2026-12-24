@@ -120,15 +120,15 @@ export default function DoctorList() {
       {!loading && !error && doctors.length === 0 && <Message text="No doctors found." />}
 
       {!loading && !error && (
-        <div className="grid">
+        <div className="card-grid">
           {doctors.map((doctor) => (
             <div className="card" key={doctor._id}>
               {/* first letter of the name (after "Dr. ") */}
               <div className="avatar">{doctor.name.replace("Dr. ", "").charAt(0)}</div>
               <h3>{doctor.name}</h3>
-              <p>{doctor.specialty}</p>
+              <p className="text-sm font-medium text-indigo-600">{doctor.specialty}</p>
               <p className="muted">{doctor.experience} years experience</p>
-              <p>Fee: ${doctor.fee}</p>
+              <p className="mt-2 text-lg font-bold">${doctor.fee}</p>
               <Link className="button-link" href={"/doctors/" + doctor._id}>
                 View and book
               </Link>

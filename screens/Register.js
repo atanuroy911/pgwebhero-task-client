@@ -61,7 +61,7 @@ export default function Register() {
         <Message type="error" text={error} />
         <button disabled={loading}>{loading ? "Please wait..." : "Register"}</button>
       </form>
-      <div style={{ marginTop: 12 }}>
+      <div className="mt-4">
         <GoogleButton />
       </div>
     </div>

@@ -2,7 +2,7 @@
 
 Doctor appointment booking for patients, doctors and an admin. The full description, roles, design decision and token storage notes are in the server repository README.
 
-**Tech:** Next.js (App Router), React, plain CSS.
+**Tech:** Next.js (App Router), React, Tailwind CSS.
 
 ## Live links
 - Website: _add after deploying_

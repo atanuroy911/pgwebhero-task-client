@@ -15,7 +15,7 @@ export default function StatsCards({ cards, byStatus }) {
 
   return (
     <>
-      <div className="grid">
+      <div className="card-grid">
         {cards.map((card) => (
           <div className="card" key={card.label}>
             <p className="muted">{card.label}</p>

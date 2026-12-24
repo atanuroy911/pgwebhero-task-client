@@ -32,6 +32,6 @@
 | `lib/api.js` | the one function that calls the server |
 | `lib/auth.js` | save, read and remove the login |
 | `app/layout.js` | frame around every page |
-| `app/globals.css` | all the styling |
+| `app/globals.css` | all the styling (Tailwind CSS) |
 
 The `page.js` files inside `app/` only connect an address to a screen, because Next.js needs that file name. The `layout.js` files inside `app/patient`, `app/doctor` and `app/admin` hold each role menu.

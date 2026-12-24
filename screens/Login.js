@@ -47,7 +47,7 @@ export default function Login() {
         <Message type="error" text={error} />
         <button disabled={loading}>{loading ? "Please wait..." : "Login"}</button>
       </form>
-      <p className="muted" style={{ margin: "12px 0" }}>
+      <p className="muted my-4 text-center">
         No account? <Link href="/register">Register</Link>
       </p>
       <GoogleButton />

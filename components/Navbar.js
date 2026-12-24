@@ -27,26 +27,29 @@ export default function Navbar() {
 
   return (
     <header className="navbar">
-      <Link href="/" className="brand">
-        DocBook
-      </Link>
-      <nav>
-        <Link href="/">Doctors</Link>
-        {/* logged in users see their dashboard and logout */}
-        {user ? (
-          <>
-            <Link href={"/" + user.role}>Dashboard</Link>
-            <button className="secondary" onClick={handleLogout}>
-              Logout
-            </button>
-          </>
-        ) : (
-          <>
-            <Link href="/login">Login</Link>
-            <Link href="/register">Register</Link>
-          </>
-        )}
-      </nav>
+      <div className="navbar-inside">
+        <Link href="/" className="brand">
+          <span className="brand-icon">+</span>
+          DocBook
+        </Link>
+        <nav>
+          <Link href="/">Doctors</Link>
+          {/* logged in users see their dashboard and logout */}
+          {user ? (
+            <>
+              <Link href={"/" + user.role}>Dashboard</Link>
+              <button className="secondary" onClick={handleLogout}>
+                Logout
+              </button>
+            </>
+          ) : (
+            <>
+              <Link href="/login">Login</Link>
+              <Link href="/register">Register</Link>
+            </>
+          )}
+        </nav>
+      </div>
     </header>
   );
 }

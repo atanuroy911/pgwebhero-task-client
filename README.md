@@ -20,3 +20,4 @@ In Google Cloud Console create an OAuth client of type "Web application". Add `h
 
 ## Deploy (for example Vercel)
 Import the repository and add `NEXT_PUBLIC_API_URL` and `NEXT_PUBLIC_GOOGLE_CLIENT_ID`. Next.js handles page reloads on private routes without extra settings.
+# pgwebhero-task-client

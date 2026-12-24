@@ -1,0 +1,8 @@
+# installed packages
+node_modules
+# build output
+.next
+next-env.d.ts
+# secret or local values
+.env
+.env.local

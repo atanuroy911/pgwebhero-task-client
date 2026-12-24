@@ -10,6 +10,7 @@
 | `/register` | `screens/Register.js` | create account form |
 | `/patient` | `screens/PatientOverview.js` | patient numbers |
 | `/patient/appointments` | `screens/PatientAppointments.js` | pay, edit and cancel bookings |
+| `/patient/checkout` | `screens/PatientCheckout.js` | pretend card payment page |
 | `/patient/payment-success` | `screens/PatientPaymentSuccess.js` | checks the payment |
 | `/doctor` | `screens/DoctorOverview.js` | doctor numbers |
 | `/doctor/appointments` | `screens/DoctorAppointments.js` | confirm, decline, complete |

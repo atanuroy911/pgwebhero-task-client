@@ -1,5 +1,5 @@
 // SCREEN: /patient/payment-success
-// Stripe sends the patient here. The server then VERIFIES the payment.
+// The payment page sends the patient here. The server then VERIFIES the payment.
 "use client";
 
 import { useEffect, useState } from "react";

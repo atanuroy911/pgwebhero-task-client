@@ -50,7 +50,7 @@ export default function PatientAppointments() {
     setBusy(false);
   }
 
-  // ask the server for the Stripe page and go there
+  // ask the server for the payment page and go there
   async function pay(id) {
     setError("");
     setBusy(true);
